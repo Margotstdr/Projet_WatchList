@@ -1,3 +1,79 @@
 <resources>
-    <string name="app_name">WatchList</string>
+    <string name="app_name">My Watch List</string>
+
+    <!-- Écran de connexion -->
+    <string name="titre_connexion">Connexion</string>
+    <string name="label_identifiant">Identifiant</string>
+    <string name="hint_identifiant">Votre identifiant</string>
+    <string name="label_mot_de_passe">Mot de passe</string>
+    <string name="hint_mot_de_passe">Votre mot de passe</string>
+    <string name="btn_connexion">Se connecter</string>
+    <string name="btn_deconnexion">Se déconnecter</string>
+    <string name="erreur_identifiant_vide">Écrivez d\'abord votre identifiant</string>
+    <string name="erreur_mot_de_passe_vide">Écrivez d\'abord votre mot de passe</string>
+    <string name="message_bienvenue">Bienvenue, %1$s !</string>
+
+    <!-- Écran menu -->
+    <string name="titre_menu">Menu</string>
+    <string name="titre_derniers_vus">Derniers vus</string>
+    <string name="titre_apercu_a_voir">Bientôt à regarder</string>
+    <string name="btn_liste_vus">Voir ma liste des vus</string>
+    <string name="btn_liste_a_voir">Voir ma liste à voir</string>
+
+    <!-- Écrans de liste -->
+    <string name="titre_liste_vus">Vus</string>
+    <string name="titre_liste_a_voir">À voir</string>
+    <string name="btn_ajouter">Ajouter</string>
+    <string name="message_liste_vide">Aucun film ni série pour le moment</string>
+    <string name="nombre_elements">Nombre de titres : %1$d</string>
+    <string name="label_filtre">Filtrer</string>
+    <string name="filtre_tous">Tous</string>
+    <string name="filtre_films">Films</string>
+    <string name="filtre_series">Séries</string>
+
+    <!-- Formulaire d'ajout -->
+    <string name="titre_ajout">Ajouter un film ou une série</string>
+    <string name="label_type">Type</string>
+    <string name="type_film">Film</string>
+    <string name="type_serie">Série</string>
+    <string name="label_titre">Titre</string>
+    <string name="hint_titre">Titre du film ou de la série</string>
+    <string name="label_duree">Durée (en minutes)</string>
+    <string name="hint_duree">Exemple : 120</string>
+    <string name="label_date_sortie">Date de sortie</string>
+    <string name="hint_date_sortie">JJ/MM/AAAA</string>
+    <string name="label_acteurs">Acteurs principaux</string>
+    <string name="hint_acteurs">Noms séparés par des virgules</string>
+    <string name="btn_enregistrer">Enregistrer</string>
+    <string name="btn_annuler">Annuler</string>
+    <string name="erreur_titre_vide">Écrivez d\'abord le titre</string>
+    <string name="erreur_duree_vide">Indiquez la durée</string>
+    <string name="erreur_duree_invalide">La durée doit être un nombre supérieur à 0</string>
+    <string name="erreur_date_vide">Indiquez la date de sortie</string>
+    <string name="erreur_date_invalide">La date doit être au format JJ/MM/AAAA</string>
+    <string name="erreur_acteurs_vides">Indiquez au moins un acteur</string>
+    <string name="message_ajout_confirme">%1$s a été ajouté à votre liste</string>
+
+    <!-- Écran de détail -->
+    <string name="titre_detail">Détail</string>
+    <string name="detail_duree">Durée : %1$d min</string>
+    <string name="detail_date_sortie">Date de sortie : %1$s</string>
+    <string name="detail_acteurs">Acteurs principaux : %1$s</string>
+    <string name="label_note">Ma note</string>
+    <string name="note_sur_cinq">Note : %1$d / 5</string>
+    <string name="label_commentaire">Mon commentaire</string>
+    <string name="hint_commentaire">Qu\'en avez-vous pensé ?</string>
+    <string name="btn_marquer_vu">Marquer comme vu</string>
+    <string name="btn_remettre_a_voir">Remettre dans la liste à voir</string>
+    <string name="btn_enregistrer_avis">Enregistrer mon avis</string>
+    <string name="erreur_note_vide">Choisissez d\'abord une note</string>
+    <string name="message_avis_enregistre">Votre avis est enregistré</string>
+
+    <!-- Listes personnalisées (fonctionnalité souhaitable) -->
+    <string name="titre_mes_listes">Mes listes</string>
+    <string name="label_nom_liste">Nom de la liste</string>
+    <string name="hint_nom_liste">Exemple : Films de Noël</string>
+    <string name="btn_creer_liste">Créer une liste</string>
+    <string name="erreur_nom_liste_vide">Donnez un nom à la liste</string>
+    <string name="message_liste_creee">La liste %1$s est créée</string>
 </resources>
