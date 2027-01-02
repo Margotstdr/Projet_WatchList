@@ -1,6 +1,7 @@
 package com.example.watchlist;
 
 import android.content.Context;
+import android.content.Intent;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -48,6 +49,16 @@ public class FilmAdapter extends RecyclerView.Adapter<FilmAdapter.OeuvreViewHold
 
         holder.tvTitre.setText(film.getTitre());
         holder.tvInfos.setText(context.getString(R.string.ligne_infos, type, film.getDuree()));
+
+        // Au clic sur la ligne : ouvrir le détail de ce film
+        holder.itemView.setOnClickListener(v -> {
+            Intent intent = new Intent(v.getContext(), DetailActivity.class);
+            intent.putExtra(DetailActivity.EXTRA_TITRE, film.getTitre());
+            intent.putExtra(DetailActivity.EXTRA_DUREE, film.getDuree());
+            intent.putExtra(DetailActivity.EXTRA_DATE, film.getDateSortie());
+            intent.putExtra(DetailActivity.EXTRA_ACTEURS, film.getActeurs());
+            v.getContext().startActivity(intent);
+        });
     }
 
     // Nombre de lignes
