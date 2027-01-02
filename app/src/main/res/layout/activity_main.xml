@@ -5,21 +5,20 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="24dp"
     tools:context=".MainActivity">
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/titre_liste_a_voir"
+        android:layout_margin="16dp"
+        android:text="@string/titre_menu"
         android:textSize="24sp"
         android:textStyle="bold" />
 
-    <Button
-        android:id="@+id/btnAjouter"
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvOeuvres"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="@string/btn_ajouter" />
-
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        tools:listitem="@layout/item_film" />
 </LinearLayout>

@@ -76,4 +76,6 @@
     <string name="btn_creer_liste">Créer une liste</string>
     <string name="erreur_nom_liste_vide">Donnez un nom à la liste</string>
     <string name="message_liste_creee">La liste %1$s est créée</string>
+
+    <string name="ligne_infos">%1$s · %2$d min</string>
 </resources>
